@@ -3,7 +3,7 @@
         xmlns:image="[http://www.google.com/schemas/sitemap-image/1.1](http://www.google.com/schemas/sitemap-image/1.1)">
   <url>
     <loc>[https://buraktonoz.com/azimut/](https://buraktonoz.com/azimut/)</loc>
-    <lastmod>2026-12-16T08:57:53.755Z</lastmod>
+    <lastmod>2026-12-16T19:32:46.348Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,12 +13,22 @@
   </url>
   <url>
     <loc>[https://buraktonoz.com/azimut/tanitim.html](https://buraktonoz.com/azimut/tanitim.html)</loc>
-    <lastmod>2026-12-16T08:57:53.755Z</lastmod>
+    <lastmod>2026-12-16T19:32:46.348Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>[https://buraktonoz.com/azimut/ek2.png](https://buraktonoz.com/azimut/ek2.png)</image:loc>
       <image:title>TKGM Tüm Parselleri Görme ve MAKS Sınır Çizimi</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>[https://buraktonoz.com/azimut/tanitim.html?makale=](https://buraktonoz.com/azimut/tanitim.html?makale=)icmesuyu-isale-hatti-boru-guzergahi-kirik-noktalari-ve-vantuztahliye-odalar-28rt</loc>
+    <lastmod>2026-12-16T19:32:45.188Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>[https://buraktonoz.com/azimut/](https://buraktonoz.com/azimut/)[https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&amp;fit=crop&amp;w=1000&amp;q=80](https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&amp;fit=crop&amp;w=1000&amp;q=80)</image:loc>
+      <image:title>İçmesuyu İsale Hattı Boru Güzergahı Kırık Noktaları ve Vantuz/Tahliye Odalarının Sahada Bulunması</image:title>
     </image:image>
   </url>
   <url>
